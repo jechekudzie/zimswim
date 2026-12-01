@@ -1,6 +1,7 @@
 import { Head, Link } from '@inertiajs/react';
 import { ArrowRight, CalendarDays, MapPin, Monitor } from 'lucide-react';
 
+import { ComingSoon } from '@/components/public/coming-soon';
 import { FlagRule } from '@/components/flag-rule';
 import { Section } from '@/components/public/section';
 import { Badge } from '@/components/ui/badge';
@@ -149,11 +150,11 @@ export default function OfficialsTraining({
 
             <Section>
                 {upcoming.length === 0 ? (
-                    <p className="rounded-lg border border-dashed border-border p-12 text-center text-muted-foreground">
-                        Nothing is on the calendar at the moment. Provinces
-                        schedule clinics through the season — check back, or ask
-                        your provincial board when the next one runs.
-                    </p>
+                    <ComingSoon>
+                        Provinces schedule clinics through the season. Check
+                        back, or ask your provincial board when the next one
+                        runs.
+                    </ComingSoon>
                 ) : (
                     <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
                         {upcoming.map((training) => (

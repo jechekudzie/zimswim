@@ -1,6 +1,7 @@
 import { Head, Link, router } from '@inertiajs/react';
 import { ShieldCheck } from 'lucide-react';
 
+import { ComingSoon } from '@/components/public/coming-soon';
 import { FlagRule } from '@/components/flag-rule';
 import { Section } from '@/components/public/section';
 import { Badge } from '@/components/ui/badge';
@@ -134,11 +135,16 @@ export default function OfficialsRegister({
                 </div>
 
                 {officials.length === 0 ? (
-                    <p className="mt-10 rounded-lg border border-dashed border-border p-12 text-center text-muted-foreground">
-                        {filtering
-                            ? 'Nobody on the register holds that combination yet.'
-                            : 'No accreditations have been ratified yet. The register fills as the technical committee ratifies them.'}
-                    </p>
+                    filtering ? (
+                        <p className="mt-10 rounded-lg border border-dashed border-border p-12 text-center text-muted-foreground">
+                            Nobody on the register holds that combination yet.
+                        </p>
+                    ) : (
+                        <ComingSoon className="mt-10">
+                            The register fills as the technical committee
+                            ratifies each accreditation.
+                        </ComingSoon>
+                    )
                 ) : (
                     <ul className="mt-10 divide-y divide-border overflow-hidden rounded-xl border border-border">
                         {officials.map((official) => (

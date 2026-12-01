@@ -10,6 +10,11 @@ import { cn } from '@/lib/utils';
  * service, which meant every image on the site was a third-party request
  * that showed a grey rectangle on a bad connection. These are the
  * federation's own photographs, served from this application.
+ *
+ * The photograph is optional. A panel standing over a particular record —
+ * this pool, this gala, this article — shows one only where that record has
+ * its own, and falls back to the brand surface rather than borrowing a
+ * picture of somewhere else.
  */
 export function PhotoPanel({
     photo,
@@ -20,7 +25,7 @@ export function PhotoPanel({
     priority = false,
     children,
 }: {
-    photo: Photo;
+    photo?: Photo;
     className?: string;
     imageClassName?: string;
     sizes?: string;
@@ -42,20 +47,22 @@ export function PhotoPanel({
                 className,
             )}
         >
-            <img
-                src={photo.src}
-                srcSet={photo.srcSet}
-                sizes={sizes}
-                alt={photo.alt}
-                loading={priority ? 'eager' : 'lazy'}
-                decoding="async"
-                style={{ objectPosition: photo.position }}
-                className={cn(
-                    'absolute inset-0 size-full object-cover',
-                    imageClassName,
-                )}
-            />
-            {washes[overlay] && (
+            {photo && (
+                <img
+                    src={photo.src}
+                    srcSet={photo.srcSet}
+                    sizes={sizes}
+                    alt={photo.alt}
+                    loading={priority ? 'eager' : 'lazy'}
+                    decoding="async"
+                    style={{ objectPosition: photo.position }}
+                    className={cn(
+                        'absolute inset-0 size-full object-cover',
+                        imageClassName,
+                    )}
+                />
+            )}
+            {photo && washes[overlay] && (
                 <div
                     aria-hidden="true"
                     className={cn('absolute inset-0', washes[overlay])}

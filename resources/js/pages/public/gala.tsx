@@ -9,7 +9,6 @@ import { PageHero } from '@/components/public/page-hero';
 import { ProcessBand } from '@/components/public/process-band';
 import { Section } from '@/components/public/section';
 import PublicLayout from '@/layouts/public-layout';
-import { photos } from '@/lib/photos';
 import { calendar } from '@/routes';
 
 type GalaDetail = {
@@ -127,7 +126,6 @@ export default function GalaPage({
             <Head title={gala.name} />
 
             <PageHero
-                image={photos.marquees}
                 title={gala.name}
                 description={`Hosted by ${gala.host}${
                     gala.venue ? ` at ${gala.venue.name}` : ''

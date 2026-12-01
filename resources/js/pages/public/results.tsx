@@ -1,6 +1,7 @@
 import { Head, Link } from '@inertiajs/react';
 import { CalendarDays, MapPin, Timer } from 'lucide-react';
 
+import { ComingSoon } from '@/components/public/coming-soon';
 import { Badge } from '@/components/ui/badge';
 import { ProcessBand } from '@/components/public/process-band';
 import { Section } from '@/components/public/section';
@@ -45,16 +46,10 @@ export default function Results({
 
             <Section>
                 {galas.length === 0 ? (
-                    <div className="rounded-xl border border-dashed border-border p-16 text-center">
-                        <Timer className="mx-auto size-8 text-muted-foreground" />
-                        <p className="mt-4 font-medium">
-                            No results published yet
-                        </p>
-                        <p className="mt-1 text-sm text-muted-foreground">
-                            Results appear here as soon as the first gala of the
-                            season is swum.
-                        </p>
-                    </div>
+                    <ComingSoon icon={Timer}>
+                        Results appear here as soon as the first gala of the
+                        season is swum and the referee has signed it off.
+                    </ComingSoon>
                 ) : (
                     <div className="overflow-hidden rounded-xl border border-border">
                         {galas.map((gala, index) => (

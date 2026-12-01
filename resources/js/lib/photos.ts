@@ -47,6 +47,21 @@ function banner(name: string, alt: string, position = '55% 50%'): Photo {
     };
 }
 
+/**
+ * A picture the federation has uploaded against a record of its own.
+ *
+ * It is served at the single size it was uploaded at, so there is no
+ * responsive set behind it. Used where the subject is a particular thing —
+ * this article, this pool — and only ever with that thing's own photograph.
+ */
+export function uploaded(
+    url: string,
+    alt: string,
+    position = '50% 50%',
+): Photo {
+    return { src: url, srcSet: url, alt, position };
+}
+
 export const photos = {
     /**
      * The federation's own hero banner: three to one, swimmer on the right,

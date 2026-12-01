@@ -59,12 +59,15 @@ class HomeController extends Controller
                 ->published()
                 ->orderByDesc('published_at')
                 ->limit(3)
-                ->get(['title', 'slug', 'excerpt', 'category', 'published_at'])
+                ->get(['title', 'slug', 'excerpt', 'category', 'cover_image_path', 'published_at'])
                 ->map(fn (Post $post): array => [
                     'title' => $post->title,
                     'slug' => $post->slug,
                     'excerpt' => $post->excerpt,
                     'category' => $post->category,
+                    // Null until somebody uploads one, and the card then
+                    // carries no picture rather than a stand-in.
+                    'image' => Images::url($post->cover_image_path),
                     'published_at' => $post->published_at?->toDateString(),
                 ]),
             'provinces' => Organization::query()

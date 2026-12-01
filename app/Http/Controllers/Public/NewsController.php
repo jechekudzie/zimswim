@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
 use App\Models\Post;
+use App\Support\Images;
 use Inertia\Inertia;
 use Inertia\Response;
 
@@ -21,6 +22,7 @@ class NewsController extends Controller
                     'slug' => $post->slug,
                     'excerpt' => $post->excerpt,
                     'category' => $post->category,
+                    'image' => Images::url($post->cover_image_path),
                     'published_at' => $post->published_at?->toDateString(),
                 ]),
         ]);
@@ -37,6 +39,7 @@ class NewsController extends Controller
                 'excerpt' => $post->excerpt,
                 'body' => $post->body,
                 'category' => $post->category,
+                'image' => Images::url($post->cover_image_path),
                 'published_at' => $post->published_at?->toDateString(),
             ],
             'related' => Post::query()

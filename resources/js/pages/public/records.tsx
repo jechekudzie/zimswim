@@ -1,6 +1,7 @@
 import { Head, router } from '@inertiajs/react';
 import { Trophy } from 'lucide-react';
 
+import { ComingSoon } from '@/components/public/coming-soon';
 import { Button } from '@/components/ui/button';
 import { ProcessBand } from '@/components/public/process-band';
 import { Section } from '@/components/public/section';
@@ -106,16 +107,11 @@ export default function Records({
                 )}
 
                 {groups.length === 0 ? (
-                    <div className="mt-12 rounded-xl border border-dashed border-border p-16 text-center">
-                        <Trophy className="mx-auto size-8 text-muted-foreground" />
-                        <p className="mt-4 font-medium">
-                            No records loaded for this selection yet
-                        </p>
-                        <p className="mt-1 text-sm text-muted-foreground">
-                            The historic record lists from the National Handbook
-                            are being imported and verified.
-                        </p>
-                    </div>
+                    <ComingSoon icon={Trophy} className="mt-12">
+                        The federation is collecting the ratified record lists
+                        from its records holder. Nothing appears here until a
+                        swim has been ratified.
+                    </ComingSoon>
                 ) : (
                     <div className="mt-10 space-y-10">
                         {groups.map(([ageGroup, rows]) => (

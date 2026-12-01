@@ -5,7 +5,7 @@ import { Prose } from '@/components/prose';
 import { Button } from '@/components/ui/button';
 import { PageHero } from '@/components/public/page-hero';
 import PublicLayout from '@/layouts/public-layout';
-import { photos } from '@/lib/photos';
+import { uploaded } from '@/lib/photos';
 import news from '@/routes/news';
 
 type Article = {
@@ -14,6 +14,7 @@ type Article = {
     excerpt: string | null;
     body: string;
     category: string;
+    image: string | null;
     published_at: string | null;
 };
 
@@ -29,7 +30,9 @@ export default function NewsArticle({
             <Head title={post.title} />
 
             <PageHero
-                image={photos.palms}
+                image={
+                    post.image ? uploaded(post.image, post.title) : undefined
+                }
                 title={post.title}
                 description={post.excerpt ?? undefined}
                 breadcrumb={

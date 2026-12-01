@@ -6,7 +6,6 @@ import { Button } from '@/components/ui/button';
 import { PageHero } from '@/components/public/page-hero';
 import PublicLayout from '@/layouts/public-layout';
 import { cn } from '@/lib/utils';
-import { photos } from '@/lib/photos';
 import results from '@/routes/results';
 
 function dateRange(starts: string, ends: string) {
@@ -69,7 +68,6 @@ export default function GalaResults({
             <Head title={`${gala.name} results`} />
 
             <PageHero
-                image={photos.freestyle}
                 title={gala.name}
                 description={`${dateRange(gala.starts_on, gala.ends_on)}, ${
                     gala.course

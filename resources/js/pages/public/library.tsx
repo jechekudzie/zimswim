@@ -1,6 +1,7 @@
 import { Head } from '@inertiajs/react';
 import { Download, FileText } from 'lucide-react';
 
+import { ComingSoon } from '@/components/public/coming-soon';
 import { Prose } from '@/components/prose';
 import { FlagRule } from '@/components/flag-rule';
 import { Section } from '@/components/public/section';
@@ -41,9 +42,10 @@ export default function Library({
 
             <Section>
                 {shelves.length === 0 ? (
-                    <p className="rounded-lg border border-dashed border-border p-12 text-center text-muted-foreground">
-                        Nothing has been published here yet.
-                    </p>
+                    <ComingSoon>
+                        The handbook, the forms and the circulars are published
+                        here as the federation releases them.
+                    </ComingSoon>
                 ) : (
                     <div className="space-y-14">
                         {shelves.map((shelf) => (

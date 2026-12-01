@@ -109,6 +109,19 @@ export function PageHero({
     size?: 'page' | 'tall';
     children?: ReactNode;
 }) {
+    /*
+     * A figure with nothing behind it is noise. Going live before the first
+     * gala is swum, the results page would open on "0 galas with results"
+     * and the register on "0 on the register", which reads as a fault
+     * rather than as a season that has not started. The page says what is
+     * coming instead.
+     */
+    const counted = figures.filter((figure) =>
+        typeof figure.value === 'number'
+            ? figure.value > 0
+            : figure.value !== '',
+    );
+
     return (
         <section
             className={cn(
@@ -186,9 +199,9 @@ export function PageHero({
                     )}
                 </div>
 
-                {figures.length > 0 && (
+                {counted.length > 0 && (
                     <dl className="mt-10 grid max-w-3xl grid-cols-2 gap-x-8 gap-y-6 border-t border-white/20 pt-7 sm:grid-cols-3">
-                        {figures.map((figure, index) => (
+                        {counted.map((figure, index) => (
                             <Figure
                                 key={figure.label}
                                 figure={figure}

@@ -19,7 +19,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Prose } from '@/components/prose';
 import PublicLayout from '@/layouts/public-layout';
-import { photos } from '@/lib/photos';
+import { photos, uploaded } from '@/lib/photos';
 import { calendar, clubs, officials, records, venues } from '@/routes';
 import galas from '@/routes/galas';
 import news from '@/routes/news';
@@ -58,6 +58,7 @@ type HomeProps = {
         slug: string;
         excerpt: string | null;
         category: string;
+        image: string | null;
         published_at: string | null;
     }[];
     provinces: { name: string; slug: string; city: string | null }[];
@@ -200,13 +201,6 @@ export default function Home({
         },
     ];
 
-    const rotation = [photos.field, photos.palms, photos.marquees, photos.dusk];
-    const podiums = [
-        photos.podiumChampions,
-        photos.podiumYouth,
-        photos.podiumTeens,
-    ];
-
     return (
         <PublicLayout overHero>
             <Head title="Zimbabwe Swimming" />
@@ -346,8 +340,7 @@ export default function Home({
                 <Section innerClassName="py-16 lg:py-20">
                     <div className="grid overflow-hidden rounded-2xl border border-border bg-card lg:grid-cols-2">
                         <PhotoPanel
-                            photo={photos.field}
-                            className="min-h-[300px] lg:min-h-full"
+                            className="lane-field min-h-[300px] lg:min-h-full"
                             overlay="soft"
                         />
 
@@ -452,18 +445,12 @@ export default function Home({
                     </p>
                 ) : (
                     <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                        {upcomingGalas.map((gala, index) => (
+                        {upcomingGalas.map((gala) => (
                             <Link
                                 key={gala.slug}
                                 href={galas.show(gala.slug)}
                                 className="group overflow-hidden rounded-xl border border-border bg-card transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg"
                             >
-                                <PhotoPanel
-                                    photo={rotation[index % rotation.length]}
-                                    sizes="(min-width: 1024px) 25vw, 100vw"
-                                    className="aspect-[5/3]"
-                                    overlay="soft"
-                                />
                                 <div className="p-5">
                                     <Badge
                                         variant="secondary"
@@ -725,13 +712,7 @@ export default function Home({
                                 className="overflow-hidden rounded-2xl border border-border bg-card"
                             >
                                 <PhotoPanel
-                                    photo={
-                                        rotation[
-                                            venue.slug.length % rotation.length
-                                        ]
-                                    }
-                                    sizes="(min-width: 768px) 33vw, 100vw"
-                                    className="aspect-[7/4]"
+                                    className="lane-field aspect-[7/4]"
                                     overlay="bottom"
                                 >
                                     <div className="flex aspect-[7/4] flex-col justify-end p-6">
@@ -787,17 +768,17 @@ export default function Home({
                                     href={news.show(article.slug)}
                                     className="group overflow-hidden rounded-2xl border border-border bg-card transition-all hover:-translate-y-1 hover:shadow-lg"
                                 >
-                                    <PhotoPanel
-                                        photo={
-                                            podiums[
-                                                article.slug.length %
-                                                    podiums.length
-                                            ]
-                                        }
-                                        sizes="(min-width: 768px) 33vw, 100vw"
-                                        className="aspect-[5/3]"
-                                        overlay="soft"
-                                    />
+                                    {article.image && (
+                                        <PhotoPanel
+                                            photo={uploaded(
+                                                article.image,
+                                                article.title,
+                                            )}
+                                            sizes="(min-width: 768px) 33vw, 100vw"
+                                            className="aspect-[5/3]"
+                                            overlay="soft"
+                                        />
+                                    )}
                                     <div className="p-6">
                                         <p className="text-xs font-semibold tracking-[0.14em] text-primary uppercase">
                                             {article.category}

@@ -48,7 +48,7 @@ export default function AuthSplitLayout({
                         aria-label="Zimbabwe Swimming home"
                         className="inline-block rounded-sm focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:outline-none"
                     >
-                        <BrandLogo className="h-12" />
+                        <BrandLogo tone="auto" className="h-12" />
                     </Link>
 
                     <FlagRule className="mt-7 h-1.5 w-20" />

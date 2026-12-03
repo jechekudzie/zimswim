@@ -7,11 +7,7 @@ import { BrandLogo } from '@/components/brand-logo';
 export default function AppLogo() {
     return (
         <div className="flex min-w-0 items-center">
-            <BrandLogo className="h-9 shrink-0 dark:hidden" />
-            <BrandLogo
-                tone="light"
-                className="hidden h-9 shrink-0 dark:block"
-            />
+            <BrandLogo tone="auto" className="h-9 shrink-0" />
             <span className="sr-only">Zimbabwe Swimming</span>
         </div>
     );

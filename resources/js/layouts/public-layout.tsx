@@ -134,7 +134,7 @@ export default function PublicLayout({
                         aria-label="Zimbabwe Swimming home"
                     >
                         <BrandLogo
-                            tone={solid ? 'dark' : 'light'}
+                            tone={solid ? 'auto' : 'light'}
                             className="h-11 sm:h-14"
                         />
                     </Link>
@@ -277,8 +277,8 @@ export default function PublicLayout({
 
             <footer className="on-dark border-t border-white/10 bg-brand-deeper text-white/80">
                 <div className="mx-auto w-full max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-                    <div className="grid gap-10 md:grid-cols-4">
-                        <div className="md:col-span-2">
+                    <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-4">
+                        <div className="col-span-2">
                             <BrandLogo tone="light" className="h-14 sm:h-16" />
                             <p className="mt-4 max-w-sm text-sm leading-relaxed">
                                 The national governing body for swimming in

@@ -3,7 +3,7 @@
 <td class="header">
 <a href="{{ $url }}" style="display: inline-block;">
 {{-- The wordmark. Most clients block images, which is why the alt text is
-     the federation's name rather than the word "logo". --}}
+     the association's name rather than the word "logo". --}}
 <img src="{{ asset('brand/logo.png') }}" class="logo" alt="Zimbabwe Swimming">
 </a>
 {{-- The flag rule, as four table cells: a gradient would not render. --}}

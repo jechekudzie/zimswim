@@ -90,7 +90,7 @@ it('refuses a swimmer outside the event age group', function (): void {
 });
 
 /**
- * Clubs pay through their province, and the federation's rule is that a
+ * Clubs pay through their province, and the association's rule is that a
  * province which has not settled by the deadline may not enter swimmers. It is
  * meant to be rare, which is exactly why it needs a test: nobody will discover
  * by accident that it stopped working.

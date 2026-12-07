@@ -1,10 +1,10 @@
 /**
  * A competition pool drawn from above.
  *
- * This stands in for photography until the federation supplies its own. It is
+ * This stands in for photography until the association supplies its own. It is
  * drawn rather than fetched for two reasons: a header that waits on a picture
  * is a header that is blank on the pool's wifi, and a measured plan of the
- * thing the federation actually governs says more than a stock photograph of
+ * thing the association actually governs says more than a stock photograph of
  * someone swimming. The markings are the real ones — eight lanes, the stripe
  * each swimmer follows with its cross near the wall, backstroke flags set back
  * from each end, and the blocks along the top.

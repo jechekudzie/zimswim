@@ -16,7 +16,7 @@ use Inertia\Response;
 /**
  * The roll of accredited technical officials.
  *
- * The federation asked for its qualified officials to be named on the site.
+ * The association asked for its qualified officials to be named on the site.
  * This publishes the fact of the accreditation and nothing else: who holds
  * what, at which grade, through which club. No address, no telephone number,
  * no date of birth — an official agreed to be on a register, not to be

@@ -134,7 +134,7 @@ class OfficialOnboarding
      * that nobody opened for them.
      *
      * The register has a second door: a registrar typing in somebody the
-     * federation has used for years. That path creates a record and nothing
+     * association has used for years. That path creates a record and nothing
      * else, so the person it describes cannot sign in, cannot be rostered
      * through the portal, and never learns the record exists. This closes it.
      *

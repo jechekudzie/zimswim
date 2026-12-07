@@ -83,7 +83,7 @@ class OrganizationSeeder extends Seeder
     /**
      * Move a body that is now known by a different slug.
      *
-     * The federation confirmed in November 2026 that the handbook carries
+     * The association confirmed in November 2026 that the handbook carries
      * the registered names, which are not the names the clubs are spoken of
      * by — Sharks rather than Sharks Swimming Club, Stingrays Swimming
      * Academy rather than Club. The slug follows the name, and this seeder
@@ -118,7 +118,7 @@ class OrganizationSeeder extends Seeder
      * Take out bodies that are no longer in the handbook.
      *
      * Anything carrying swimmers is left alone and reported instead: removing
-     * it would orphan a register, and that is a decision for the federation
+     * it would orphan a register, and that is a decision for the association
      * rather than for a seeder.
      *
      * @param  array<int, int>  $known

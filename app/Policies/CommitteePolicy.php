@@ -12,7 +12,7 @@ use App\Support\Permissions;
  *
  * A committee belongs to the body that elected it, so each body keeps its
  * own: a province may name its executive, and only the national office may
- * change the federation's.
+ * change the association's.
  */
 class CommitteePolicy
 {

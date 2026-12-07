@@ -7,7 +7,7 @@ use Illuminate\Support\Facades\Schema;
 /**
  * Clinics, exam sittings and refreshers on the officials' calendar.
  *
- * The federation's complaint was concrete: the last timekeeping clinic was
+ * The association's complaint was concrete: the last timekeeping clinic was
  * advertised through a link that turned people away. Somebody who wants to
  * learn to officiate should be able to find the next date and put their name
  * down, so attendance is open by default and a cap is something a host has to

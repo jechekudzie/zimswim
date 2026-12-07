@@ -16,7 +16,7 @@ use Inertia\Response;
 /**
  * Clinics and exam sittings, and putting your name down for one.
  *
- * The federation's complaint was that the last timekeeping clinic was
+ * The association's complaint was that the last timekeeping clinic was
  * advertised behind a link that turned people away. Nothing here restricts
  * who may attend: no account is needed, no accreditation is needed, and a
  * session is open unless its host has deliberately capped it or closed it.
@@ -36,7 +36,7 @@ class OfficialTrainingController extends Controller
         /*
          * A short tail of what has just been run. Somebody who missed a
          * clinic needs to see that it happened rather than conclude the
-         * federation has not held one.
+         * association has not held one.
          */
         $recent = OfficialTraining::query()
             ->published()

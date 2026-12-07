@@ -282,7 +282,7 @@ class GalaProgrammeSeeder extends Seeder
      * The Zimbabwe Senior National Championships, Bulawayo, 18-22 February 2027.
      *
      * Typed from the handbook's programme of events, with three deviations
-     * the federation's results convenor has confirmed and will amend in the
+     * the association's results convenor has confirmed and will amend in the
      * next edition:
      *
      * 1. The printed programme skips the 21st, so its last two days are
@@ -424,11 +424,11 @@ class GalaProgrammeSeeder extends Seeder
      *
      * The handbook prints this one as a plain list of races with an empty
      * Event column and no heats or finals split, each race carrying every
-     * age group on one line. The federation has asked for it to go up as
+     * age group on one line. The association has asked for it to go up as
      * printed rather than be numbered here, so it is: no event numbers, and
      * the running order is the order it is printed in. The day headings in
      * the handbook read "30th February" and "31st February"; the dates used
-     * here are the ones the federation gave.
+     * here are the ones the association gave.
      */
     private function juniorNationals(): void
     {

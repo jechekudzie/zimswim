@@ -208,7 +208,7 @@ class OfficialTrainingController extends Controller
             'location' => ['nullable', 'string', 'max:255'],
             'is_online' => ['boolean'],
             // Left empty on purpose means no cap, which is the default the
-            // federation asked for: a clinic exists to be attended.
+            // association asked for: a clinic exists to be attended.
             'capacity' => ['nullable', 'integer', 'min:1', 'max:1000'],
             'registration_closes_at' => ['nullable', 'date'],
             'contact_name' => ['nullable', 'string', 'max:255'],

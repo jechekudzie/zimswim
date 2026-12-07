@@ -10,7 +10,7 @@ use App\Support\Permissions;
  * Who may change the sponsor board.
  *
  * The same permission as the rest of the website, and national only: a
- * sponsor named on the front page is the federation's own arrangement, not a
+ * sponsor named on the front page is the association's own arrangement, not a
  * province's.
  */
 class SponsorPolicy

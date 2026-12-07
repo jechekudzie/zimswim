@@ -54,7 +54,7 @@ class CertificateDocument
 
     /**
      * The national body, for the contact line and the signature block. Read
-     * from its own record rather than from config, so the federation can
+     * from its own record rather than from config, so the association can
      * change an address on the organisations screen without a deployment.
      */
     private function national(): ?Organization

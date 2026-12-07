@@ -86,7 +86,7 @@ export default function GalaResults({
                     </Button>
                 }
                 /*
-                 * Where a gala was timed in the federation's meet software
+                 * Where a gala was timed in the association's meet software
                  * there is nothing to count here, and three zeros beside a
                  * published results file read as a failure rather than as a
                  * different way of working. The figures appear only when

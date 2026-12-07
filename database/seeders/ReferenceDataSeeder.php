@@ -5,7 +5,7 @@ namespace Database\Seeders;
 use Illuminate\Database\Seeder;
 
 /**
- * Everything the federation actually runs on, and nothing invented.
+ * Everything the association actually runs on, and nothing invented.
  *
  * This is the seeder to run on a live server. It writes the handbook: the
  * roles, the season and its fees, the national body and its provinces and
@@ -22,7 +22,7 @@ use Illuminate\Database\Seeder;
  *
  * ContentSeeder is included: its sponsors are the two the handbook names on
  * its own sponsors page, and its articles are written from the handbook. It
- * is the only seeder here that writes something the federation will want to
+ * is the only seeder here that writes something the association will want to
  * edit rather than keep, so anything changed through the admin and then
  * re-seeded goes back to what is written here. Nothing else does.
  */

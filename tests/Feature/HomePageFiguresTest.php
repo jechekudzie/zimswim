@@ -14,7 +14,7 @@ beforeEach(function (): void {
     $this->season = Season::factory()->create(['is_current' => true]);
 });
 
-it('counts the bodies and clubs the federation actually has', function (): void {
+it('counts the bodies and clubs the association actually has', function (): void {
     Member::factory()->count(2)->create(['organization_id' => $this->club->getKey()]);
 
     $this->get(route('home'))
@@ -74,12 +74,12 @@ it('does not call a learner a qualified official', function (): void {
             ->etc());
 });
 
-it('reports nothing rather than nought on a federation that has just started', function (): void {
+it('reports nothing rather than nought on an association that has just started', function (): void {
     /*
      * The state the site goes live in: the handbook is loaded, but no
      * swimmer has been registered through it and no record ratified on it.
      * A hero band announcing nought swimmers says something about the
-     * federation that is not true, so the figure is left out instead.
+     * association that is not true, so the figure is left out instead.
      */
     $this->get(route('home'))
         ->assertOk()

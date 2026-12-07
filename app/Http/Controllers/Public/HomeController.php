@@ -29,7 +29,7 @@ class HomeController extends Controller
         $season = Season::current();
 
         return Inertia::render('public/home', [
-            // Wording the federation can change, already resolved against what
+            // Wording the association can change, already resolved against what
             // the page ships with, so the page never has to check.
             'content' => $this->content->forPage('home'),
             'season' => $season === null ? null : [

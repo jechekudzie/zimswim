@@ -115,7 +115,7 @@ export default function About({
                 <Section tone="surface">
                     <SectionHeading
                         title="Zimbabwe Swimming executive"
-                        lead="The board elected to run the sport nationally. A post shown as vacant is one the federation is still filling."
+                        lead="The board elected to run the sport nationally. A post shown as vacant is one the association is still filling."
                     />
 
                     <div className="mt-10 space-y-8">

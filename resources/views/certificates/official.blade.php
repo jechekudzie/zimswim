@@ -56,7 +56,7 @@
 
     .logo { height: 19mm; }
 
-    .federation {
+    .association {
         margin-top: 4mm;
         font-size: 13pt;
         font-weight: bold;
@@ -162,9 +162,9 @@
             <img src="{{ $logo }}" alt="" class="logo">
         @endif
 
-        <div class="federation">ZIMBABWE SWIMMING</div>
+        <div class="association">ZIMBABWE SWIMMING</div>
         <div class="contact">
-            The national federation for swimming in Zimbabwe
+            The national association for swimming in Zimbabwe
             @if ($contactEmail)
                 <br>{{ $contactEmail }}@if ($contactPhone) &nbsp;&bull;&nbsp; {{ $contactPhone }}@endif
             @endif

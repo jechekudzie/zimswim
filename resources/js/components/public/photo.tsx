@@ -9,7 +9,7 @@ import { cn } from '@/lib/utils';
  * This replaced a component that fetched its pictures from a placeholder
  * service, which meant every image on the site was a third-party request
  * that showed a grey rectangle on a bad connection. These are the
- * federation's own photographs, served from this application.
+ * association's own photographs, served from this application.
  *
  * The photograph is optional. A panel standing over a particular record —
  * this pool, this gala, this article — shows one only where that record has

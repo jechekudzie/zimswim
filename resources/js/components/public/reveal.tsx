@@ -47,7 +47,7 @@ export function Reveal({
 /**
  * Runs a whole number up to its value when it comes into view.
  *
- * For the figures a federation is measured by: swimmers, clubs, ratified
+ * For the figures an association is measured by: swimmers, clubs, ratified
  * records. A reader who has asked for less motion, or a figure of zero, is
  * given the number straight away.
  */

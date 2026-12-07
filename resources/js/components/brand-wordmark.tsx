@@ -1,7 +1,7 @@
 import { cn } from '@/lib/utils';
 
 /**
- * The federation's wordmark, drawn inline rather than loaded as an image.
+ * The association's wordmark, drawn inline rather than loaded as an image.
  *
  * The supplied artwork has black ink and three flag colours. Inlining it
  * lets the ink follow `currentColor` while the green, gold and red stay

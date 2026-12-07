@@ -82,7 +82,7 @@ describe('sponsors', function (): void {
 });
 
 describe('committees', function (): void {
-    it('shows the body being acted in, not the whole federation', function (): void {
+    it('shows the body being acted in, not the whole association', function (): void {
         Committee::factory()->create(['organization_id' => $this->national->getKey(), 'name' => 'National Executive']);
         Committee::factory()->create(['organization_id' => $this->province->getKey(), 'name' => 'Provincial Executive']);
 
@@ -130,7 +130,7 @@ describe('committees', function (): void {
             'is_published' => false,
         ]);
 
-        // This is what the federation needs between somebody standing down
+        // This is what the association needs between somebody standing down
         // and their successor being confirmed.
         $this->get(route('about'))
             ->assertOk()

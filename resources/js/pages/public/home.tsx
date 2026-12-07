@@ -45,7 +45,7 @@ type Featured = UpcomingGala & {
 
 type HomeProps = {
     /**
-     * Wording and pictures the federation can change, already resolved
+     * Wording and pictures the association can change, already resolved
      * against what the page ships with — so every lookup here is a string,
      * never a missing key.
      */
@@ -132,10 +132,10 @@ export default function Home({
     const say = (key: string) => content[key] ?? '';
 
     /*
-     * A figure the federation has not filled in yet is left out rather than
+     * A figure the association has not filled in yet is left out rather than
      * published as a zero. On the day the site goes up no swimmer has been
      * registered through it and no record ratified on it, and a hero band
-     * announcing nought swimmers says something about the federation that
+     * announcing nought swimmers says something about the association that
      * is not true.
      */
     const figures = [

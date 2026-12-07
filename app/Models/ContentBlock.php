@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 /**
- * One piece of wording or one picture the federation has changed.
+ * One piece of wording or one picture the association has changed.
  *
  * Rows exist only where something has been changed from what the page ships
  * with, so this table is normally much smaller than the catalogue.

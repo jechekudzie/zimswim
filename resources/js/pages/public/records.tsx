@@ -108,9 +108,9 @@ export default function Records({
 
                 {groups.length === 0 ? (
                     <ComingSoon icon={Trophy} className="mt-12">
-                        The federation is collecting the ratified record lists
-                        from its records holder. Nothing appears here until a
-                        swim has been ratified.
+                        Zimbabwe Swimming is collecting the ratified record
+                        lists from its records holder. Nothing appears here
+                        until a swim has been ratified.
                     </ComingSoon>
                 ) : (
                     <div className="mt-10 space-y-10">

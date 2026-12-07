@@ -1,5 +1,5 @@
 /**
- * The federation's own photographs.
+ * The association's own photographs.
  *
  * Every public page opens on one of these rather than on stock or on a
  * placeholder service: they were taken at Zimbabwean galas, so the site shows
@@ -30,7 +30,7 @@ function photo(name: string, alt: string, position = '50% 50%'): Photo {
 }
 
 /**
- * One of the federation's designed page banners.
+ * One of the association's designed page banners.
  *
  * The artwork supplied carries its page title and rule baked into the left
  * third. Only the photographic part is used here: a title drawn into a
@@ -48,7 +48,7 @@ function banner(name: string, alt: string, position = '55% 50%'): Photo {
 }
 
 /**
- * A picture the federation has uploaded against a record of its own.
+ * A picture the association has uploaded against a record of its own.
  *
  * It is served at the single size it was uploaded at, so there is no
  * responsive set behind it. Used where the subject is a particular thing —
@@ -64,7 +64,7 @@ export function uploaded(
 
 export const photos = {
     /**
-     * The federation's own hero banner: three to one, swimmer on the right,
+     * The association's own hero banner: three to one, swimmer on the right,
      * open water on the left where the heading goes, and the flag wave
      * already drawn across the foot of it. It is served at its own widths
      * because it is not a 3:2 photograph like the rest.

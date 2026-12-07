@@ -47,7 +47,7 @@ it('leaves an administrator on the board dashboard', function (): void {
         'organization_id' => $this->club->getKey(),
     ]);
 
-    // They are an official too, but they also run the federation, so the
+    // They are an official too, but they also run the association, so the
     // dashboard is still the right landing.
     $this->actingAs($admin)
         ->get(route('dashboard'))

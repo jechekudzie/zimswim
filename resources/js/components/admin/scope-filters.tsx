@@ -15,7 +15,7 @@ export type ProvinceOption = { value: number; label: string };
  * Narrowing a register by where somebody swims.
  *
  * Picking a province narrows the club list in the browser rather than
- * fetching it again — a federation has a few dozen clubs, not thousands, and
+ * fetching it again — an association has a few dozen clubs, not thousands, and
  * a round trip to filter a short list reads as lag. Choosing a club clears
  * any province that no longer contains it, so the two controls can never
  * describe an empty set between them.

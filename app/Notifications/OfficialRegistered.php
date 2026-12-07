@@ -17,7 +17,7 @@ use Illuminate\Support\Facades\Password;
  *
  * This is the other door onto the register, and it opens on a different kind
  * of person: usually somebody who already officiates — a referee the
- * federation has had for fifteen years — being written into the system for
+ * association has had for fifteen years — being written into the system for
  * the first time, rather than a learner starting out.
  *
  * So it says nothing about lessons, exams or learner sessions. Those belong

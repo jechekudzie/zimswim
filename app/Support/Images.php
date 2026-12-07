@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 
 /**
- * Pictures the federation uploads: a sponsor's logo, an article's photograph.
+ * Pictures the association uploads: a sponsor's logo, an article's photograph.
  *
  * Gathered here because the same three rules apply wherever one is attached,
  * and each is easy to get subtly wrong on its own: the file is stored under a

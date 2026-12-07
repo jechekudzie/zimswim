@@ -5,7 +5,7 @@ import { cn } from '@/lib/utils';
 /**
  * A section of the site that has nothing in it yet.
  *
- * The federation is going live before every list behind the site is filled:
+ * The association is going live before every list behind the site is filled:
  * the records are still being collected, the first gala of the season has
  * not been swum, the technical committee has not ratified an accreditation
  * yet. Each of those pages says so in the same words and the same panel, so

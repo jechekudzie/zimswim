@@ -104,7 +104,7 @@ export default function NewsIndex({
                     <EmptyState
                         icon={Newspaper}
                         title="Nothing written yet"
-                        description="Season openings, gala reports, calls for officials — anything the federation wants swimmers and clubs to read."
+                        description="Season openings, gala reports, calls for officials — anything the association wants swimmers and clubs to read."
                     />
                 ) : (
                     <>

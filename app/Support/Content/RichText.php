@@ -186,7 +186,7 @@ final class RichText
         /*
          * The charset hint is not decoration: without it libxml reads the
          * fragment as Latin-1 and every apostrophe and dash in the
-         * federation's wording comes back as mojibake.
+         * association's wording comes back as mojibake.
          */
         $document->loadHTML(
             '<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><body>'.$html.'</body>',

@@ -46,7 +46,7 @@ export type SeasonSummary = {
  * national organisation's own record, so a missing number is a null here
  * rather than a placeholder on the page.
  */
-export type Federation = {
+export type Association = {
     name: string;
     email: string | null;
     phone: string | null;

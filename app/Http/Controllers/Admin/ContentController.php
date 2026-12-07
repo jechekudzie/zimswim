@@ -19,7 +19,7 @@ use Inertia\Response;
  * Changing the wording and pictures on the public pages.
  *
  * Every box shows what the page currently says, whether that is the wording
- * it shipped with or something the federation has written since. Emptying a
+ * it shipped with or something the association has written since. Emptying a
  * box is how you undo: the row is removed and the original comes back, which
  * is why there is no separate reset button to go looking for.
  */

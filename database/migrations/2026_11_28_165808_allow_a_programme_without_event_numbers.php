@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\Schema;
  * Not every programme numbers its events.
  *
  * The Junior Nationals programme in the 2026/2027 handbook is a plain list
- * of races with an empty Event column, and the federation has asked for it
+ * of races with an empty Event column, and the association has asked for it
  * to be published as printed rather than numbered by us. So the number
  * becomes optional, and a position carries the running order instead.
  */

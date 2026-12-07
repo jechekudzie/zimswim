@@ -86,7 +86,7 @@ describe('club page', function (): void {
 
         /*
          * An assistant coach did not ask to have their mobile on a public
-         * page. The head coach is the person the federation asked us to
+         * page. The head coach is the person the association asked us to
          * publish, and the head coach sorts the rest.
          */
         $this->get(route('clubs.show', [$this->province, $this->club]))

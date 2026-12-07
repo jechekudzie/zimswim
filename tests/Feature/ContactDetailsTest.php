@@ -28,8 +28,8 @@ it('shares the national body\'s contact details with every public page', functio
     $this->get(route('home'))
         ->assertOk()
         ->assertInertia(fn ($page) => $page
-            ->where('federation.name', $national->name)
-            ->where('federation.whatsapp', '263772123456'));
+            ->where('association.name', $national->name)
+            ->where('association.whatsapp', '263772123456'));
 });
 
 it('offers no WhatsApp number when the national body has not given one', function (): void {
@@ -37,5 +37,5 @@ it('offers no WhatsApp number when the national body has not given one', functio
 
     $this->get(route('home'))
         ->assertOk()
-        ->assertInertia(fn ($page) => $page->where('federation.whatsapp', null));
+        ->assertInertia(fn ($page) => $page->where('association.whatsapp', null));
 });

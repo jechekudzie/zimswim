@@ -38,7 +38,7 @@ describe('the public calendar', function (): void {
         ]);
 
         // Somebody who missed it needs to see that it happened, rather than
-        // conclude the federation has not run one.
+        // conclude the association has not run one.
         $this->get(route('officials.training'))
             ->assertOk()
             ->assertInertia(fn ($page) => $page

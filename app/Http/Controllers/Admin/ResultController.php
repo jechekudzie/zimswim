@@ -118,7 +118,7 @@ class ResultController extends Controller
     /**
      * The recording screen, which shows times the referee has not released.
      *
-     * Entering times is what this screen is for, and the federation's rule is
+     * Entering times is what this screen is for, and the association's rule is
      * that nobody else sees a time before the referee signs it off: times are
      * corrected here, and a swimmer who read 31.05 off this screen and then
      * saw 31.50 published would have every reason to think a result had been

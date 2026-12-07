@@ -11,7 +11,7 @@ import { home } from '@/routes';
  * season. The flag rule closes the page the way it opens the public one.
  */
 export function AppFooter() {
-    const { federation, organization } = usePage().props;
+    const { association, organization } = usePage().props;
 
     return (
         <footer className="mt-auto border-t border-border bg-brand-surface/70">
@@ -27,7 +27,7 @@ export function AppFooter() {
                         </>
                     ) : (
                         <span className="font-medium text-foreground">
-                            {federation.name}
+                            {association.name}
                         </span>
                     )}
                 </p>

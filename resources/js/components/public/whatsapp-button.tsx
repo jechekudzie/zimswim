@@ -1,9 +1,9 @@
 import { usePage } from '@inertiajs/react';
 
-import type { Federation } from '@/types';
+import type { Association } from '@/types';
 
 /**
- * A standing link to the federation's WhatsApp line.
+ * A standing link to the association's WhatsApp line.
  *
  * The number comes from the national organisation's record, so this renders
  * nothing at all until someone enters one: a chat button that opens an empty
@@ -12,9 +12,9 @@ import type { Federation } from '@/types';
  * page on a phone.
  */
 export function WhatsAppButton() {
-    const { federation } = usePage<{ federation: Federation }>().props;
+    const { association } = usePage<{ association: Association }>().props;
 
-    if (!federation?.whatsapp) {
+    if (!association?.whatsapp) {
         return null;
     }
 
@@ -24,7 +24,7 @@ export function WhatsAppButton() {
 
     return (
         <a
-            href={`https://wa.me/${federation.whatsapp}?text=${message}`}
+            href={`https://wa.me/${association.whatsapp}?text=${message}`}
             target="_blank"
             rel="noopener noreferrer"
             className="group fixed right-5 bottom-5 z-50 flex items-center gap-0 overflow-hidden rounded-full bg-[#25D366] py-3.5 pr-0 pl-3.5 text-white shadow-lg shadow-black/25 transition-[padding,box-shadow] duration-300 hover:pr-5 hover:shadow-xl focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-background focus-visible:outline-none motion-reduce:transition-none sm:right-7 sm:bottom-7"

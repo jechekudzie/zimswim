@@ -16,13 +16,13 @@ use Inertia\Response;
 /**
  * Committees and the people on them.
  *
- * Shown for the body being acted in rather than for the whole federation,
+ * Shown for the body being acted in rather than for the whole association,
  * because a committee belongs to whoever elected it. A province administrator
  * opens this page and sees their own executive; the national office sees the
- * federation's.
+ * association's.
  *
  * A member can be taken off the published list without being deleted, which
- * is what the federation needs between somebody standing down and their
+ * is what the association needs between somebody standing down and their
  * successor being confirmed.
  */
 class CommitteeController extends Controller

@@ -16,7 +16,7 @@ use Inertia\Response;
 /**
  * Where a technical official lands when they sign in.
  *
- * An official does not administer a federation; they work through a course,
+ * An official does not administer an association; they work through a course,
  * sit an exam, stand on a pool deck and collect a certificate. The board
  * dashboard answers none of those, so they get their own screen: one page
  * showing exactly where they are on each category they are working towards,

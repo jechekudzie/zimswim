@@ -77,7 +77,7 @@ class CommitteeSeeder extends Seeder
      *
      * Only seats the handbook names are touched. A member added through the
      * admin holds an office the seeder has no opinion about, and is left
-     * exactly where the federation put them.
+     * exactly where the association put them.
      */
     private function prune(): void
     {
@@ -121,7 +121,7 @@ class CommitteeSeeder extends Seeder
      * Seat the officers of a board, keyed by the office rather than by the
      * name holding it.
      *
-     * The federation sends spelling corrections — a chairperson's name typed
+     * The association sends spelling corrections — a chairperson's name typed
      * two ways between the handbook and the minutes. Keyed on the name, a
      * correction seeded a second member and left the misspelt one on the
      * about page beside it. Keyed on the office, it is the correction it was

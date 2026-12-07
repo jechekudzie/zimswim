@@ -4,7 +4,7 @@ namespace App\Support\Content;
 
 /**
  * Every piece of wording and every picture on the public pages that the
- * federation may change without a developer.
+ * association may change without a developer.
  *
  * The catalogue lives in code rather than in the database, and the database
  * holds only what has been changed. Three things follow from that, and they

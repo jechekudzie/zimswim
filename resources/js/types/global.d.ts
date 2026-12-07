@@ -1,6 +1,6 @@
 import type { Auth } from '@/types/auth';
 import type {
-    Federation,
+    Association,
     NotificationFeed,
     OrganizationSummary,
 } from '@/types/platform';
@@ -16,7 +16,7 @@ declare module '@inertiajs/core' {
         sharedPageProps: {
             name: string;
             auth: Auth;
-            federation: Federation;
+            association: Association;
             organization: OrganizationSummary | null;
             notifications: NotificationFeed | null;
             sidebarOpen: boolean;

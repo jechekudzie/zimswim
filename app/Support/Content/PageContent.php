@@ -6,7 +6,7 @@ use App\Models\ContentBlock;
 use Illuminate\Support\Facades\Storage;
 
 /**
- * Resolves a page's wording: what the federation has changed, over what the
+ * Resolves a page's wording: what the association has changed, over what the
  * page shipped with.
  *
  * Read once per request and cached for the request, because several bands of

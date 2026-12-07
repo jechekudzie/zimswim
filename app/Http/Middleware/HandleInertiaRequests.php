@@ -61,7 +61,7 @@ class HandleInertiaRequests extends Middleware
                     && TechnicalOfficial::where('user_id', $user->getKey())->exists(),
             ],
             'organization' => $this->currentOrganization(),
-            'federation' => $this->federation(),
+            'association' => $this->association(),
             'switchableOrganizations' => $user === null
                 ? []
                 : $this->context->switchableFor($user)->map($this->summarise(...))->values()->all(),
@@ -112,13 +112,13 @@ class HandleInertiaRequests extends Middleware
      * How the public reaches the national body.
      *
      * Read from the national organisation's own row rather than from config,
-     * so the federation can change the number on the organisations screen
+     * so the association can change the number on the organisations screen
      * without a deployment. A missing number is a null, not an empty string:
      * the WhatsApp button checks for it and stays off the page.
      *
      * @return array{name: string, email: string|null, phone: string|null, whatsapp: string|null}
      */
-    private function federation(): array
+    private function association(): array
     {
         $national = Organization::query()
             ->where('type', OrganizationType::National)

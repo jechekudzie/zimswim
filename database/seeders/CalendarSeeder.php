@@ -66,7 +66,7 @@ class CalendarSeeder extends Seeder
     }
 
     /**
-     * Carry a gala across when the federation changes what it is called.
+     * Carry a gala across when the association changes what it is called.
      *
      * The slug is the gala's address — entries, results and anything already
      * linked to hang off it — so a renamed meet has to keep its row rather
@@ -77,7 +77,7 @@ class CalendarSeeder extends Seeder
         /** @var array<string, string> $renamed Old slug => the slug it is known by now. */
         $renamed = [
             // Was 'Zimbabwe Swimming National Development' until the
-            // federation confirmed the correct name in November 2026.
+            // association confirmed the correct name in November 2026.
             'national-development-2027' => 'junior-level-1-nationals-2027',
             // And then confirmed it again from the programme's own title.
             'junior-level-1-nationals-2027' => 'national-junior-level-1-championships-2027',
@@ -159,7 +159,7 @@ class CalendarSeeder extends Seeder
                  * The second weekend, not the first. The championship runs
                  * 20 to 22 and 27 to 29 November, and ending it on the 22nd
                  * dropped it off the calendar between the two — which is why
-                 * the federation reported the second weekend as missing. The
+                 * the association reported the second weekend as missing. The
                  * description below carries the gap; the programme carries
                  * the days actually swum.
                  */

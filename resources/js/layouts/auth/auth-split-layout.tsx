@@ -12,7 +12,7 @@ import type { AuthLayoutProps } from '@/types';
  *
  * The form is given the side a reader starts on and a plain white ground,
  * because the only job here is to get someone through the door. The panel
- * beside it says what is behind the door in the federation's own terms, and
+ * beside it says what is behind the door in the association's own terms, and
  * it is a panel rather than a background so nothing is ever typed over a
  * photograph.
  */

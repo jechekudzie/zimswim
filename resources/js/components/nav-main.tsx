@@ -19,7 +19,7 @@ export type NavGroup = {
 /**
  * The backend navigation, grouped by the question each screen answers.
  *
- * A federation administrator does not think in an alphabet of screens: they
+ * An association administrator does not think in an alphabet of screens: they
  * think about the register, then a competition, then the Academy, then who
  * may do what. Keeping those together means the thing you want next is the
  * thing below the one you are on.

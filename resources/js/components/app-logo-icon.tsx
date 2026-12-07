@@ -1,7 +1,7 @@
 import { cn } from '@/lib/utils';
 
 /**
- * The federation's mark on its own: the swimmer over the flag waves, lifted
+ * The association's mark on its own: the swimmer over the flag waves, lifted
  * out of the full logo for the places too tight to carry the wordmark.
  *
  * Two files rather than one tinted SVG, because the mark is four colours and

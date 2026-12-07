@@ -44,7 +44,7 @@ export default function Library({
                 {shelves.length === 0 ? (
                     <ComingSoon>
                         The handbook, the forms and the circulars are published
-                        here as the federation releases them.
+                        here as Zimbabwe Swimming releases them.
                     </ComingSoon>
                 ) : (
                     <div className="space-y-14">

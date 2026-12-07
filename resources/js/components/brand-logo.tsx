@@ -1,7 +1,7 @@
 import { cn } from '@/lib/utils';
 
 /**
- * The federation's logo.
+ * The association's logo.
  *
  * The artwork supplied is a black wordmark on a transparent ground, which
  * disappears on anything dark, so `tone="light"` serves a knockout copy whose

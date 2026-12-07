@@ -98,7 +98,7 @@ export default function SponsorForm({
                                             label="About them"
                                             name="description"
                                             defaultValue={sponsor?.description}
-                                            hint="Not shown on the home page band. Kept for the federation's own record and for anywhere a sponsor is written about."
+                                            hint="Not shown on the home page band. Kept for the association's own record and for anywhere a sponsor is written about."
                                             error={errors.description}
                                         />
                                     </div>

@@ -12,10 +12,10 @@ use App\Support\Permissions;
  * Who may write for the site.
  *
  * The same permission that governs the website's wording, because an article
- * on the news page is the federation speaking in the same voice. Provinces
+ * on the news page is the association speaking in the same voice. Provinces
  * hold it too, so an article belongs to whoever wrote it: a province may
  * write and edit its own, and only the national office may touch the ones
- * published in the federation's own name.
+ * published in the association's own name.
  */
 class PostPolicy
 {
@@ -45,7 +45,7 @@ class PostPolicy
         /*
          * Every article written here is stamped with the organisation it was
          * written in, so scope answers it. An older article carrying none is
-         * the federation's own, and only somebody acting nationally may
+         * the association's own, and only somebody acting nationally may
          * change that.
          */
         return $post->organization_id === null

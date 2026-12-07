@@ -126,7 +126,7 @@ class DirectoryController extends Controller
                 'name' => $coach->fullName(),
                 'role' => $coach->is_head_coach ? 'Head coach' : 'Coach',
                 'qualification' => $coach->qualification,
-                // Only the head coach's line is published. The federation
+                // Only the head coach's line is published. The association
                 // asked for the person a parent should call, and printing
                 // every coach's mobile is not that.
                 'email' => $coach->is_head_coach ? $coach->email : null,

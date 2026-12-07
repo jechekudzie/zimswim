@@ -50,7 +50,7 @@ have. Your place on the officials register is now on it.
 @endforeach
 </table>
 
-**Please check this is right.** It was typed in from the federation's records,
+**Please check this is right.** It was typed in from the association's records,
 and you are the person most likely to spot a grade or a date that is wrong. If
 anything is off, tell your club administrator rather than applying again — they
 can correct it, and your history stays attached to you.
@@ -59,7 +59,7 @@ can correct it, and your history stays attached to you.
 
 Your portal shows everything the register holds for you. Nothing is recorded
 against you yet beyond your details, so if you already hold an accreditation
-the federation has not got it written down — tell your club administrator and
+the association has not got it written down — tell your club administrator and
 they will put it on.
 @endif
 

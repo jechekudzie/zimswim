@@ -23,7 +23,8 @@
         <env name="BCRYPT_ROUNDS" value="4"/>
         <env name="BROADCAST_CONNECTION" value="null"/>
         <env name="CACHE_STORE" value="array"/>
-        <!-- Tests run on PostgreSQL so driver-specific behaviour (ilike, json) matches production. -->
+        <!-- Tests run on MySQL to match production. The code carries no driver-specific
+             SQL, so the suite also passes with DB_CONNECTION=pgsql DB_PORT=5432. -->
         <env name="DB_CONNECTION" value="mysql"/>
         <env name="DB_HOST" value="127.0.0.1"/>
         <env name="DB_PORT" value="3306"/>

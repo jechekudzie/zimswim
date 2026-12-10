@@ -23,7 +23,9 @@ return new class extends Migration
         });
 
         // Existing programmes are already in event-number order.
-        DB::statement('UPDATE gala_events SET position = event_number');
+        // Coalesced because position is NOT NULL and, on MySQL in strict
+        // mode, an unnumbered row would otherwise abort the migration.
+        DB::statement('UPDATE gala_events SET position = COALESCE(event_number, 0)');
     }
 
     public function down(): void

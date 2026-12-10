@@ -92,7 +92,9 @@ class VenueController extends Controller
             ->when($request->string('grade')->toString(), fn ($query, $grade) => $query->where('grade', $grade))
             ->when($request->string('search')->toString(), function ($query, $search): void {
                 $like = '%'.str_replace('%', '\%', $search).'%';
-                $query->where(fn ($inner) => $inner->where('name', 'ilike', $like)->orWhere('city', 'ilike', $like));
+                $query->where(fn ($inner) => $inner
+                    ->whereLike('name', $like, caseSensitive: false)
+                    ->orWhereLike('city', $like, caseSensitive: false));
             })
             ->with('province:id,name')
             ->orderBy('name');

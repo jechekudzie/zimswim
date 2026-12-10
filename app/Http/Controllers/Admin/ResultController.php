@@ -325,8 +325,9 @@ class ResultController extends Controller
      */
     private function announceResults(Gala $gala, GalaEvent $event): void
     {
-        // reorder() first: the relation is ordered by place, and Postgres will
-        // not accept an ORDER BY column that a SELECT DISTINCT does not select.
+        // reorder() first: the relation is ordered by place, and neither
+        // MySQL nor Postgres accepts an ORDER BY column that a SELECT
+        // DISTINCT does not select.
         $clubIds = $event->results()->reorder()->distinct()->pluck('organization_id');
         $notification = new ResultsPublished($gala, $event->title(), $event->event_number);
 

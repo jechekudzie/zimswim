@@ -97,7 +97,9 @@ class UserController extends Controller
             ->whereHas('organizations', fn ($query) => $query->whereIn('organizations.id', $scopeIds))
             ->when($request->string('search')->toString(), function ($query, $search): void {
                 $like = '%'.str_replace('%', '\%', $search).'%';
-                $query->where(fn ($inner) => $inner->where('name', 'ilike', $like)->orWhere('email', 'ilike', $like));
+                $query->where(fn ($inner) => $inner
+                    ->whereLike('name', $like, caseSensitive: false)
+                    ->orWhereLike('email', $like, caseSensitive: false));
             })
             ->with('organizations:id,name,type')
             ->orderBy('name');

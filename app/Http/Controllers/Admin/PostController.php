@@ -174,7 +174,7 @@ class PostController extends Controller
             ->with(['author:id,name', 'organization:id,name'])
             ->when($request->string('search')->toString(), function (Builder $query, string $search): void {
                 $like = '%'.str_replace('%', '\%', $search).'%';
-                $query->where('title', 'ilike', $like);
+                $query->whereLike('title', $like, caseSensitive: false);
             })
             ->when($request->string('status')->toString(), fn (Builder $query, string $status) => match ($status) {
                 'published' => $query->whereNotNull('published_at')->where('published_at', '<=', now()),

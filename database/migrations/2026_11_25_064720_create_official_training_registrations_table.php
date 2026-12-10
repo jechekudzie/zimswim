@@ -33,7 +33,7 @@ return new class extends Migration
 
             // One place per person. A second attempt updates the first rather
             // than taking a seat twice.
-            $table->unique(['official_training_id', 'email']);
+            $table->unique(['official_training_id', 'email'], 'training_registrations_training_email_unique');
         });
     }
 

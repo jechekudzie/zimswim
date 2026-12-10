@@ -169,9 +169,9 @@ class Member extends Model
         $like = '%'.str_replace('%', '\%', $term).'%';
 
         $query->where(function (Builder $query) use ($like): void {
-            $query->where('first_name', 'ilike', $like)
-                ->orWhere('last_name', 'ilike', $like)
-                ->orWhere('membership_number', 'ilike', $like);
+            $query->whereLike('first_name', $like, caseSensitive: false)
+                ->orWhereLike('last_name', $like, caseSensitive: false)
+                ->orWhereLike('membership_number', $like, caseSensitive: false);
         });
     }
 }

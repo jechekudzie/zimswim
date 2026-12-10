@@ -24,7 +24,7 @@ return new class extends Migration
             $table->text('notes')->nullable();
             $table->timestamps();
 
-            $table->unique(['technical_official_id', 'category', 'grade']);
+            $table->unique(['technical_official_id', 'category', 'grade'], 'accreditations_official_category_grade_unique');
         });
     }
 

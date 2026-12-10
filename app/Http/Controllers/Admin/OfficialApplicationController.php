@@ -240,10 +240,10 @@ class OfficialApplicationController extends Controller
             ->when($request->string('search')->toString(), function ($query, $search): void {
                 $like = '%'.str_replace('%', '\%', $search).'%';
                 $query->where(fn ($inner) => $inner
-                    ->where('first_name', 'ilike', $like)
-                    ->orWhere('last_name', 'ilike', $like)
-                    ->orWhere('email', 'ilike', $like)
-                    ->orWhere('reference', 'ilike', $like));
+                    ->whereLike('first_name', $like, caseSensitive: false)
+                    ->orWhereLike('last_name', $like, caseSensitive: false)
+                    ->orWhereLike('email', $like, caseSensitive: false)
+                    ->orWhereLike('reference', $like, caseSensitive: false));
             })
             // The oldest open application is the one somebody has been
             // waiting on longest, so the queue reads in that order.

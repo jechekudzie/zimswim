@@ -173,7 +173,7 @@ class DocumentController extends Controller
             ->when($request->string('category')->toString(), fn (Builder $query, string $category) => $query->where('category', $category))
             ->when($request->string('search')->toString(), function (Builder $query, string $search): void {
                 $like = '%'.str_replace('%', '\%', $search).'%';
-                $query->where('title', 'ilike', $like);
+                $query->whereLike('title', $like, caseSensitive: false);
             })
             ->orderByDesc('created_at');
     }

@@ -155,9 +155,9 @@ class TechnicalOfficial extends Model
         $like = '%'.str_replace('%', '\%', $term).'%';
 
         $query->where(function (Builder $query) use ($like): void {
-            $query->where('first_name', 'ilike', $like)
-                ->orWhere('last_name', 'ilike', $like)
-                ->orWhere('registration_number', 'ilike', $like);
+            $query->whereLike('first_name', $like, caseSensitive: false)
+                ->orWhereLike('last_name', $like, caseSensitive: false)
+                ->orWhereLike('registration_number', $like, caseSensitive: false);
         });
     }
 }

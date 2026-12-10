@@ -234,7 +234,9 @@ class OrganizationController extends Controller
             )
             ->when($request->string('search')->toString(), function ($query, $search): void {
                 $like = '%'.str_replace('%', '\%', $search).'%';
-                $query->where(fn ($inner) => $inner->where('name', 'ilike', $like)->orWhere('code', 'ilike', $like));
+                $query->where(fn ($inner) => $inner
+                    ->whereLike('name', $like, caseSensitive: false)
+                    ->orWhereLike('code', $like, caseSensitive: false));
             })
             ->with('parent:id,name')
             ->withCount([
